@@ -1,0 +1,55 @@
+/* styles.css */
+body{
+  background:#0d0d0d;
+  font-family:Arial;
+  color:white;
+  display:flex;
+  justify-content:center;
+  padding:30px;
+}
+
+.container{
+  width:100%;
+  max-width:380px;
+  background:#1a1a1a;
+  padding:20px;
+  border-radius:10px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+  font-size:22px;
+}
+
+label{
+  font-size:14px;
+  margin-top:10px;
+  display:block;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border-radius:5px;
+  border:1px solid #333;
+  background:#0f0f0f;
+  color:white;
+}
+
+.btn{
+  width:100%;
+  padding:10px;
+  margin-top:15px;
+  background:#4a3cff;
+  border:none;
+  border-radius:5px;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:#6a5cff;
+}
